@@ -162,8 +162,8 @@ Desenvolvedor com experiência em:
 
 ## 📬 Contato
 
-- LinkedIn: [(seu linkedin)](https://www.linkedin.com/in/kaua-victor-santos/)  
-- GitHub: [(seu github)  ](https://github.com/kauavictorss/)
+- LinkedIn: [(Kauã Victor S. Santos)](https://www.linkedin.com/in/kaua-victor-santos/)  
+- GitHub: [(kauavictorss)  ](https://github.com/kauavictorss/)
 
 ---
 
