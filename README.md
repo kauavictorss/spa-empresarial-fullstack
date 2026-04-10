@@ -127,10 +127,6 @@ npm run dev
 
 npx cypress open  
 
-ou  
-
-npx playwright test  
-
 ---
 
 ## 📸 Preview
