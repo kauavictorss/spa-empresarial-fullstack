@@ -156,10 +156,24 @@ Desenvolvedor com experiência em:
 
 ---
 
-## 📬 Contato
+## 👨‍💻 Autor
 
-- LinkedIn: [(Kauã Victor S. Santos)](https://www.linkedin.com/in/kaua-victor-santos/)  
-- GitHub: [(kauavictorss)  ](https://github.com/kauavictorss/)
+<div align="center">
+  <img src="https://github.com/kauavictorss.png" width="150px" style="border-radius: 50%;" alt="Kauã Victor"/>
+  <br>
+  <h1>Kauã Victor Silva dos Santos</h1>
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kauavictorss)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaua-victor-santos/)
+</div>
+
+---
+
+## 🎓 Certificação DIO
+
+Projeto desenvolvido como parte do Bootcamp **CI&T - Do Prompt ao Agente** no módulo de **Introdução a Engenharia de Prompt**, da **[Digital Innovation One (DIO)](https://www.dio.me)**.
+
+[![Certificado DIO](https://img.shields.io/badge/Certificado-DIO-ef4444?style=for-the-badge&logo=douban)](https://www.dio.me/certificate/UDNGPF8K/share)
 
 ---
 
