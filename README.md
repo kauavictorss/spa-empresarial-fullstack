@@ -6,7 +6,13 @@
 
 ## 📌 Sobre o Projeto
 
-Este projeto consiste em uma **Single Page Application (SPA)** responsiva, desenvolvida para atender micro, pequenas e médias empresas.
+Este projeto foi realizado como parte de um **desafio de projeto da DIO**, no módulo **Introdução a Engenharia de Prompts** (referência: [digitalinnovationone/copilot-prompts](https://github.com/digitalinnovationone/copilot-prompts)).
+
+O desafio incluiu duas etapas orientadas por IA:
+- **AGENT 1 - Entrevistador de Carreira em Tecnologia**: simulação de entrevista com um entrevistador de carreira.
+- **AGENT 2 - Planejador de Carreiras**: construção de um plano de carreira em uma conversa separada.
+
+Além disso, este projeto consiste em uma **Single Page Application (SPA)** responsiva, desenvolvida para atender micro, pequenas e médias empresas.
 
 O objetivo principal é simular um **cenário real de mercado**, aplicando boas práticas de desenvolvimento backend com **Java + Spring Boot**, integração com frontend moderno e testes automatizados.
 
@@ -171,7 +177,7 @@ Desenvolvedor com experiência em:
 
 ## 🎓 Certificação DIO
 
-Projeto desenvolvido como parte do Bootcamp **CI&T - Do Prompt ao Agente** no módulo de **Introdução a Engenharia de Prompt**, da **[Digital Innovation One (DIO)](https://www.dio.me)**.
+Projeto desenvolvido como parte do Bootcamp **CI&T - Do Prompt ao Agente** no módulo de **Introdução a Engenharia de Prompts**, da **[Digital Innovation One (DIO)](https://www.dio.me)**.
 
 [![Certificado DIO](https://img.shields.io/badge/Certificado-DIO-ef4444?style=for-the-badge&logo=douban)](https://www.dio.me/certificate/UDNGPF8K/share)
 
